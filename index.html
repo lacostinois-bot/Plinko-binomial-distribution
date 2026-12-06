@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="theme-color" content="#CFE5EA">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Plinko board</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    html, body { margin: 0; padding: 0; background: #CFE5EA; }
+    canvas { display: block; touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+             -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+    body { overscroll-behavior-y: none; }
+    /* invisible text so the browser loads Jost before the sketch draws */
+    .preload { font-family: Jost; position: absolute; opacity: 0; pointer-events: none; }
+    .preload b { font-weight: 700; }
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+</head>
+<body>
+  <span class="preload">Plinko <b>board</b></span>
+  <script src="sketch.js"></script>
+</body>
+</html>
